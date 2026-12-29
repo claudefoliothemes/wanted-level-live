@@ -1,0 +1,24 @@
+{
+  "name": "wanted-level-live",
+  "version": "0.1.0",
+  "description": "An unofficial GTA fan theme, not affiliated with Rockstar Games or Take-Two Interactive: a hot sunset over a bay city, drawn live on your graphics card. A big low sun sits on the far skyline behind tall palms and a roadside neon MOTEL sign, an art-deco hotel glows pink and cyan with OCEAN down its tower, traffic crosses a causeway, and a coral convertible cruises the road at the foot of the window. Five stars hang at the top right. Press anywhere to commit a crime and one lights. With one star, police lights race along the causeway. With two, a cruiser comes up behind the convertible. With three, a helicopter flies in and sweeps the water with its searchlight. With five, the skyline pulses red and blue. Leave it alone for twenty seconds and the stars go out one at a time, and now and then the city finds a little trouble of its own. All of the art is original: no logos, characters, or anything else from the games. With quiet sound: surf, a warm synth pad, and a short siren whoop when you press.",
+  "author": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "homepage": "https://github.com/claudefoliothemes/wanted-level-live",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "fan-theme",
+    "sunset",
+    "neon",
+    "city",
+    "palms",
+    "synthwave",
+    "live",
+    "shader"
+  ],
+  "repository": "https://github.com/claudefoliothemes/wanted-level-live"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "wanted-level-live",
+  "owner": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "metadata": {
+    "description": "An unofficial fan theme for the Claude Code desktop app: a sunset bay city with palms, neon, and five wanted stars that light when you press, fan art after the mood of the GTA games."
+  },
+  "plugins": [
+    {
+      "name": "wanted-level-live",
+      "source": "./",
+      "description": "An unofficial fan theme: a sunset bay city with palms, neon, and five wanted stars that light when you press, fan art after the mood of the GTA games."
+    }
+  ]
+}
